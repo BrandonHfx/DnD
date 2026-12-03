@@ -39,7 +39,7 @@ Changling Rogue
 ### Towns:
 [[Lullin (Dev)]]
 [[Danaus]]
-[[later/Locations/Ashgrove/Banu]]
+[[Banu]]
 
 ### Plot Points:
 [[Changing of Leaves]]

@@ -1,6 +1,6 @@
 
 Player Characters:
-[[wiki/content/Characters 1/Party Adjacent/Tekra Tlalic]]
+[[Tekra Tlalic]]
 
 
 Antagonists:

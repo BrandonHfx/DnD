@@ -1,10 +1,4 @@
----
-title: Lullin
-draft: false
----
 Lullin is a small town in the Northernmost parts of [[Celesion]]
-
-%%
 
 ```leaflet  
 ### Tutorial: [https://youtu.be/54EyMzJP5DU](https://youtu.be/54EyMzJP5DU)  
@@ -45,10 +39,13 @@ marker: default,1895.8858628826065,2245.7711370484753,,Frozenforge Tavern,,
 
 ```
 
-%%
-Lullin hosts the [[wiki/content/Notes/Festival of Ends]] once every 70 years.
+Lullin hosts the [[Festival of Ends]] once every 70 years.
 
 The streets of Lullin are carved with Nevermelt ice, filled with undying fire.
 
 While a town full of mostly Tradesman and Hunters, Lullin is home to the Deity [[Freya (Rey)]]
 along with her family.
+
+
+
+

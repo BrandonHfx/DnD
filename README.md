@@ -1,22 +1,31 @@
-# Campaign Notes
+# A Change of Scenery: DnD Wiki
 
-A static website of tabletop campaign notes, built with [Quartz v4](https://quartz.jzhao.xyz/), a generator that publishes Markdown notes as a website.
+The campaign wiki at [dndwiki.site](https://dndwiki.site), built with [Quartz](https://quartz.jzhao.xyz) v4.
 
-## Structure
+## Layout
 
-- `content/`: the campaign notes, organized into folders for areas, characters, equipment, and locations, plus an index page.
-- `quartz/`: the Quartz engine.
-- `quartz.config.ts` and `quartz.layout.ts`: site settings and page layout.
-
-## Running locally
-
-```bash
-npm install
-npx quartz build --serve -d docs
+```
+content/
+  index.md            Home page
+  Campaign/           Session notes, overview, festival, and plot hooks
+  Locations/          Regions and towns (Ashgrove, Danaus, Celesion)
+  Characters/         Party, player characters, NPCs, and the Sins
+  Equipment/          Magic items and gear
+  Hidden/             Hidden notes
+  Maps/               Map and location images
 ```
 
-Then open the local address the command prints.
+Links use the shortest form, for example `[[Roth]]`, so notes can move between folders without breaking links.
+
+## Preview locally
+
+```
+npm ci
+npx quartz build --serve
+```
+
+The site deploys to GitHub Pages on each push to `master` (see `.github/workflows/deploy.yaml`).
 
 ## Credits
 
-Built on Quartz by Jacky Zhao, released under the MIT license. See `LICENSE.txt`.
+Built on Quartz by Jacky Zhao (MIT). See `LICENSE.txt`.
