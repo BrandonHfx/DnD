@@ -3,6 +3,7 @@ title: THE REAL TRUTH THAT THE WORLD HASN'T FIGURED OUT YET!
 draft: false
 tags: []
 hidden: true
+noindex: true
 ---
 Slippery Phil's hotdogs are secretly poisoning everyone who eats them.
 
