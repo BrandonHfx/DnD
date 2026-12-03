@@ -6,7 +6,7 @@ draft: false
 hidden: false
 ---
 # Dungeon Master:
-## Salt & Vi (Salt or Brandon)
+## Salt (Salt or Brandon)
 
 
 # Player Characters: 
