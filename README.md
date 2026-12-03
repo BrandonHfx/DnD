@@ -1,19 +1,22 @@
-# Quartz v4
+# Campaign Notes
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+A static website of tabletop campaign notes, built with [Quartz v4](https://quartz.jzhao.xyz/), a generator that publishes Markdown notes as a website.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
-Quartz v4 features a from-the-ground rewrite focusing on end-user extensibility and ease-of-use.
+## Structure
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+- `content/`: the campaign notes, organized into folders for areas, characters, equipment, and locations, plus an index page.
+- `quartz/`: the Quartz engine.
+- `quartz.config.ts` and `quartz.layout.ts`: site settings and page layout.
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+## Running locally
 
-## Sponsors
+```bash
+npm install
+npx quartz build --serve -d docs
+```
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
-<a></a>
+Then open the local address the command prints.
+
+## Credits
+
+Built on Quartz by Jacky Zhao, released under the MIT license. See `LICENSE.txt`.
